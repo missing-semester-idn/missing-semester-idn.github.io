@@ -452,4 +452,4 @@ Perintah `:s` (substitute) ([dokumentasi](https://vim.fandom.com/wiki/Search_and
 1. Kustomisasi lebih lanjut `~/.vimrc` Anda dan instal lebih banyak plugin.
 1. (Lanjutan) Konversi XML ke JSON ([file contoh](/2020/files/example-data.xml))
    menggunakan macro Vim. Cobalah lakukan ini sendiri, tetapi Anda dapat melihat bagian
-   [macro](#macros) di atas jika Anda terjebak.
+   [macro](#macro) di atas jika Anda terjebak.

@@ -18,8 +18,8 @@ IDE dan workflow berbasis terminal masing-masing memiliki kelebihan dan kekurang
 Dalam kuliah ini, kita akan membahas:
 
 - [Editing teks dan Vim](#text-editing-and-vim)
-- [Code intelligence dan language server](#code-intelligence-and-language-servers)
-- [Pengembangan berbasis AI](#ai-powered-development)
+- [Code intelligence dan language server](#code-intelligence-dan-language-server)
+- [Pengembangan berbasis AI](#pengembangan-berbasis-ai)
 - [Ekstensi dan fungsionalitas IDE lainnya](#extensions-and-other-ide-functionality)
 
 [vs-code]: https://code.visualstudio.com/

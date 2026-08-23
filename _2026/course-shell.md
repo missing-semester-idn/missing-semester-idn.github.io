@@ -306,8 +306,8 @@ Ada juga `grep pattern file`, yang mencari baris yang cocok dengan `pattern`
 di `file`. Yang satu ini patut mendapat perhatian lebih karena _sangat_ berguna
 dan memiliki berbagai fitur yang lebih luas dari yang mungkin diharapkan.
 `pattern` sebenarnya adalah _regular expression_ yang bisa mengekspresikan pola
-yang sangat kompleks --- kita akan [membahasnya](/2026/code-quality/#regular-expressions)
-di kuliah code quality. Anda juga bisa menentukan direktori sebagai ganti file
+yang sangat kompleks --- kita akan [membahasnya](/2026/code-quality/#ekspresi-reguler)
+dalam beberapa kuliah mendatang. Anda juga bisa menentukan direktori sebagai ganti file
 (atau membiarkannya kosong untuk `.`) dan memberikan `-r` untuk mencari secara
 rekursif di semua file dalam direktori.
 

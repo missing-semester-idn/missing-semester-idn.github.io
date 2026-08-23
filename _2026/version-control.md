@@ -173,7 +173,7 @@ Blob, tree, dan commit disatukan dengan cara ini: mereka semua adalah object. Ke
 mereka mereferensikan object lain, mereka sebenarnya tidak _berisi_ object tersebut dalam
 representasi on-disk mereka, tetapi memiliki referensi ke object tersebut melalui hash-nya.
 
-Sebagai contoh, tree untuk struktur direktori contoh [di atas](#snapshots)
+Sebagai contoh, tree untuk struktur direktori contoh [di atas](#snapshot)
 (divisualisasikan menggunakan `git cat-file -p 698281bc680d1995c5f4caaf3359721a5a58d48d`),
 terlihat seperti ini:
 

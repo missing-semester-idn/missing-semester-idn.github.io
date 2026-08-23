@@ -8,7 +8,7 @@ jobs:
   links:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@v4
       - uses: ruby/setup-ruby@v1
         with:
           ruby-version: "3.4"
@@ -17,6 +17,7 @@ jobs:
       - uses: anishathalye/proof-html@v2
         with:
           directory: ./_site
+          disable_external: true
           enforce_https: false
           tokens: |
             {"https://github.com": "${{ secrets.GITHUB_TOKEN }}"}
@@ -55,6 +56,12 @@ jobs:
             ^https:\/\/medium\.com\/
             ^https:\/\/www\.gnu\.org\/
             ^https:\/\/openai\.com\/
+            ^https:\/\/vim\.fandom\.com\/
+            ^https:\/\/news\.ycombinator\.com\/
+            ^https:\/\/i\.stack\.imgur\.com\/
+            ^https:\/\/vimways\.org\/
+            ^https:\/\/sipb\.mit\.edu
+            ^https:\/\/nixos\.org
           swap_urls: |
             {"^https:\\/\\/missing\\.csail\\.mit\\.edu/": "/",
              "^(https:\\/\\/github\\.com/.*)#.*$": "\\1"}

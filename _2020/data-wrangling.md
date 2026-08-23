@@ -54,7 +54,7 @@ ssh myserver journalctl
 
 Apa yang baru saja kita tulis adalah sebuah _regular expression_ sederhana; sebuah konstruksi kuat yang memungkinkan Anda mencocokkan teks terhadap pola. Perintah `s` ditulis dalam bentuk: `s/REGEX/SUBSTITUTION/`, di mana `REGEX` adalah regular expression yang ingin Anda cari, dan `SUBSTITUTION` adalah teks yang ingin Anda substitusikan untuk teks yang cocok.
 
-(Anda mungkin mengenali sintaks ini dari bagian "Search and replace" di [catatan kuliah](/2020/editors/#advanced-vim) Vim kita! Memang, Vim menggunakan sintaks untuk mencari dan mengganti yang mirip dengan perintah substitution `sed`. Mempelajari satu tools sering kali membantu Anda menjadi lebih mahir dengan tools lainnya.)
+(Anda mungkin mengenali sintaks ini dari bagian "Search and replace" di [catatan kuliah](/2020/editors/#vim-lanjutan) Vim kita! Memang, Vim menggunakan sintaks untuk mencari dan mengganti yang mirip dengan perintah substitution `sed`. Mempelajari satu tools sering kali membantu Anda menjadi lebih mahir dengan tools lainnya.)
 
 ## Regular expressions
 
@@ -160,7 +160,7 @@ ssh myserver journalctl
  | awk '{print $2}' | paste -sd,
 ```
 
-Jika Anda menggunakan macOS: perhatikan bahwa perintah seperti yang ditunjukkan tidak akan bekerja dengan `paste` BSD yang disertakan dengan macOS. Lihat [latihan 4 dari kuliah shell tools](/2020/shell-tools/#exercises) untuk lebih lanjut tentang perbedaan antara BSD dan GNU coreutils serta petunjuk cara menginstal GNU coreutils di macOS.
+Jika Anda menggunakan macOS: perhatikan bahwa perintah seperti yang ditunjukkan tidak akan bekerja dengan `paste` BSD yang disertakan dengan macOS. Lihat [latihan 4 dari kuliah shell tools](/2020/shell-tools/#latihan) untuk lebih lanjut tentang perbedaan antara BSD dan GNU coreutils serta petunjuk cara menginstal GNU coreutils di macOS.
 
 Mari kita mulai dengan `paste`: tools ini memungkinkan Anda menggabungkan baris (`-s`) dengan delimiter karakter tunggal (`-d`; `,` dalam kasus ini). Tetapi apa urusan `awk` ini?
 

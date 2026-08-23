@@ -13,14 +13,14 @@ video:
 
 Terdapat berbagai alat dan teknik yang mendukung developer dalam menulis kode berkualitas tinggi. Dalam kuliah ini, kita akan membahas:
 
-- [Formatting](#formatting)
+- [Formatting](#pemformatan)
 - [Linting](#linting)
-- [Testing](#testing)
-- [Pre-commit hooks](#pre-commit-hooks)
-- [Continuous integration](#continuous-integration)
-- [Command runners](#command-runners)
+- [Testing](#pengujian)
+- [Pre-commit hooks](#hook-pre-commit)
+- [Continuous integration](#integrasi-berkelanjutan)
+- [Command runners](#command-runner)
 
-Sebagai topik bonus, kita juga akan membahas [regular expressions](#regular-expressions), topik lintas bidang yang memiliki aplikasi dalam kualitas kode (misalnya, untuk menjalankan subset tes yang cocok dengan pola) maupun domain lain seperti IDE (misalnya, untuk search and replace).
+Sebagai topik bonus, kita juga akan membahas [regular expressions](#ekspresi-reguler), topik lintas bidang yang memiliki aplikasi dalam kualitas kode (misalnya, untuk menjalankan subset tes yang cocok dengan pola) maupun domain lain seperti IDE (misalnya, untuk search and replace).
 
 Banyak dari alat-alat ini bersifat spesifik untuk bahasa pemrograman tertentu (misalnya, [Ruff](https://docs.astral.sh/ruff/) linter/formatter untuk Python). Dalam beberapa kasus, alat akan mendukung beberapa bahasa (misalnya, [Prettier](https://prettier.io/) code formatter). Namun, konsep-konsepnya hampir universal --- Anda dapat menemukan code formatter, linter, testing library, dan sebagainya untuk bahasa pemrograman apa pun.
 
@@ -30,7 +30,7 @@ Code auto-formatter secara otomatis mempercantik sintaks permukaan. Dengan cara 
 
 Beberapa alat seperti Prettier [sangat dapat dikonfigurasi](https://prettier.io/docs/configuration); Anda harus menyimpan file konfigurasi dalam [version control](/2026/version-control/) untuk proyek Anda. Alat lain, seperti [Black](https://github.com/psf/black) dan [gofmt](https://pkg.go.dev/cmd/gofmt) memiliki konfigurasi yang terbatas atau tidak ada, untuk mengurangi [bikeshedding](https://en.wikipedia.org/wiki/Law_of_triviality).
 
-Anda dapat mengatur [integrasi IDE](/2026/development-environment/#code-intelligence-and-language-servers) dengan code formatter Anda, sehingga kode Anda akan secara otomatis di-format saat Anda mengetik atau ketika Anda menyimpan file. Anda juga dapat menambahkan file [EditorConfig](https://editorconfig.org/) ke proyek Anda, yang mengkomunikasikan pengaturan tingkat proyek tertentu ke IDE Anda seperti ukuran indentasi untuk setiap jenis file.
+Anda dapat mengatur [integrasi IDE](/2026/development-environment/#code-intelligence-dan-language-server) dengan code formatter Anda, sehingga kode Anda akan secara otomatis di-format saat Anda mengetik atau ketika Anda menyimpan file. Anda juga dapat menambahkan file [EditorConfig](https://editorconfig.org/) ke proyek Anda, yang mengkomunikasikan pengaturan tingkat proyek tertentu ke IDE Anda seperti ukuran indentasi untuk setiap jenis file.
 
 # Linting
 
@@ -76,9 +76,9 @@ Secara umum, skrip yang berjalan di CI tidak akan langsung membuat perubahan pad
 
 Repositori sering menyertakan [status badge](https://docs.github.com/en/actions/how-tos/monitor-workflows/add-a-status-badge) di README mereka, menampilkan status CI dan informasi lainnya seperti code coverage. Sebagai contoh, di bawah ini adalah status build Missing Semester saat ini.
 
-[![Build Status](https://github.com/missing-semester/missing-semester/actions/workflows/build.yml/badge.svg)](https://github.com/missing-semester/missing-semester/actions/workflows/build.yml) [![Links Status](https://github.com/missing-semester/missing-semester/actions/workflows/links.yml/badge.svg)](https://github.com/missing-semester/missing-semester/actions/workflows/links.yml)
+[![Build Status](https://github.com/missing-semester-idn/missing-semester-idn.github.io/actions/workflows/build.yml/badge.svg)](https://github.com/missing-semester-idn/missing-semester-idn.github.io/actions/workflows/build.yml) [![Links Status](https://github.com/missing-semester-idn/missing-semester-idn.github.io/actions/workflows/links.yml/badge.svg)](https://github.com/missing-semester-idn/missing-semester-idn.github.io/actions/workflows/links.yml)
 
-> [Links checker](https://github.com/missing-semester/missing-semester/blob/master/.github/workflows/links.yml) kami, yang menggunakan GitHub Action [proof-html](https://github.com/anishathalye/proof-html) sering gagal, biasanya karena masalah dengan situs web pihak ketiga. Namun, ini telah membantu kami menangkap dan memperbaiki banyak tautan yang rusak (terkadang karena kesalahan ketik, sebagian besar karena situs web memindahkan konten tanpa menambahkan redirect atau situs web yang menghilang).
+> [Links checker](https://github.com/missing-semester-idn/missing-semester-idn.github.io/blob/main/.github/workflows/links.yml) kami, yang menggunakan GitHub Action [proof-html](https://github.com/anishathalye/proof-html) sering gagal, biasanya karena masalah dengan situs web pihak ketiga. Namun, ini telah membantu kami menangkap dan memperbaiki banyak tautan yang rusak (terkadang karena kesalahan ketik, sebagian besar karena situs web memindahkan konten tanpa menambahkan redirect atau situs web yang menghilang).
 
 Cara yang baik untuk mempelajari detail layanan CI, formatter, linter, dan testing library adalah melalui contoh. Temukan proyek open-source berkualitas tinggi di GitHub --- semakin mirip dengan proyek Anda dalam bahasa pemrograman, domain, ukuran dan cakupan, dan sebagainya, semakin baik --- dan pelajari file `pyproject.toml`, `.github/workflows/`, `DEVELOPMENT.md`, dan file relevan lainnya.
 
@@ -159,7 +159,7 @@ Write a Python-style regex pattern that matches the requested path from log line
 1. Konfigurasikan formatter, linter, dan pre-commit hooks untuk proyek yang sedang Anda kerjakan. Jika Anda memiliki banyak error: autoformatting akan menangani error format. Untuk error linter, coba gunakan [AI agent](/2026/agentic-coding/) untuk memperbaiki semua error linter. Pastikan AI agent dapat menjalankan linter dan mengamati hasilnya, sehingga dapat berjalan dalam loop iteratif untuk memperbaiki semua masalah. Periksa hasilnya dengan hati-hati untuk memastikan AI tidak merusak kode Anda!
 1. Pelajari testing library untuk bahasa yang Anda kuasai dan tulis unit test untuk proyek yang sedang Anda kerjakan. Jalankan alat code coverage, buat laporan coverage dalam format HTML, dan amati hasilnya. Dapatkah Anda menemukan baris-baris yang ter-cover? Code coverage Anda kemungkinan akan sangat rendah. Coba tulis beberapa tes secara manual untuk meningkatkannya. Coba gunakan [AI agent](/2026/agentic-coding/) untuk meningkatkan coverage; pastikan coding agent dapat menjalankan tes dengan coverage dan menghasilkan laporan coverage baris per baris, sehingga ia tahu di mana harus fokus. Apakah tes yang dihasilkan AI benar-benar bagus?
 1. Atur continuous integration untuk berjalan pada setiap push untuk proyek yang sedang Anda kerjakan. Buat CI menjalankan formatting, linting, dan tes. Rusak kode Anda dengan sengaja (misalnya, perkenalkan pelanggaran linter), dan pastikan CI menangkapnya.
-1. Coba tulis [pola regex](#regular-expressions) dan gunakan [alat command-line](/2026/course-shell/) `grep` untuk menemukan kemunculan `subprocess.Popen(..., shell=True)` dalam kode Anda. Sekarang, coba "rusak" pola regex tersebut. Apakah [semgrep](#linting) masih berhasil mencocokkan kode berbahaya yang membingungkan pemanggilan grep Anda?
+1. Coba tulis [pola regex](#ekspresi-reguler) dan gunakan [alat command-line](/2026/course-shell/) `grep` untuk menemukan kemunculan `subprocess.Popen(..., shell=True)` dalam kode Anda. Sekarang, coba "rusak" pola regex tersebut. Apakah [semgrep](#linting) masih berhasil mencocokkan kode berbahaya yang membingungkan pemanggilan grep Anda?
 1. Latih search-and-replace regex di IDE atau editor teks Anda dengan mengganti [penanda bullet Markdown](https://spec.commonmark.org/0.31.2/#bullet-list-marker) `-` dengan penanda bullet `*` di [catatan kuliah ini](https://raw.githubusercontent.com/missing-semester/missing-semester/refs/heads/master/_2026/code-quality.md). Perhatikan bahwa mengganti semua karakter "-" dalam file akan salah, karena ada banyak penggunaan karakter tersebut yang bukan penanda bullet.
 1. Tulis regex untuk menangkap dari struktur JSON berbentuk `{"name": "Alyssa P. Hacker", "college": "MIT"}` nama tersebut (misalnya, `Alyssa P. Hacker`, dalam contoh ini). Petunjuk: dalam percobaan pertama Anda, Anda mungkin berakhir menulis regex yang mengekstrak `Alyssa P. Hacker", "college": "MIT`; baca tentang greedy quantifier di [dokumentasi regex Python](https://docs.python.org/3/library/re.html) untuk mengetahui cara memperbaikinya.
     1. Buat pola regex bekerja bahkan dalam situasi di mana nama memiliki karakter `"` di dalamnya (tanda kutip ganda dapat di-escape dalam JSON dengan `\"`).

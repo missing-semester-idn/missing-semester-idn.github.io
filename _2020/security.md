@@ -146,7 +146,7 @@ Gunakan [Signal](https://signal.org/) atau [Keybase](https://keybase.io/). Keama
 
 ## SSH
 
-Kita telah membahas penggunaan SSH dan SSH keys di [ceramah sebelumnya](/2020/command-line/#remote-machines). Mari kita lihat aspek kriptografi dari hal ini.
+Kita telah membahas penggunaan SSH dan SSH keys di [ceramah sebelumnya](/2020/command-line/#mesin-remote). Mari kita lihat aspek kriptografi dari hal ini.
 
 Ketika Anda menjalankan `ssh-keygen`, ia menghasilkan asymmetric key pair, `public_key, private_key`. Ini dihasilkan secara acak, menggunakan entropy yang disediakan oleh sistem operasi (dikumpulkan dari event hardware, dll.). Public key disimpan apa adanya (ini publik, jadi menjaganya tetap rahasia tidak penting), tetapi saat disimpan, private key harus dienkripsi di disk. Program `ssh-keygen` meminta passphrase kepada pengguna, dan ini dimasukkan melalui key derivation function untuk menghasilkan key, yang kemudian digunakan untuk mengenkripsi private key dengan symmetric cipher.
 
