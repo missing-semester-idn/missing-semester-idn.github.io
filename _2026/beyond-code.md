@@ -404,8 +404,8 @@ yakin apakah bantuan AI diizinkan untuk tugas tertentu, tanyakan!
 1. Pilih proyek open-source yang Anda minati dan lihat riwayat commit terbarunya
    (`git log`). Temukan satu commit dengan pesan yang baik yang menjelaskan
    *mengapa* perubahan dilakukan, dan satu dengan pesan yang lemah yang hanya
-   mendeskripsikan *apa* yang berubah. Untuk yang lemah, lihat diff (`git show
-   <hash>`) dan coba tulis pesan commit yang lebih baik mengikuti struktur
+   mendeskripsikan *apa* yang berubah. Untuk yang lemah, lihat diff (`git show <hash>`)
+   dan coba tulis pesan commit yang lebih baik mengikuti struktur
    Masalah → Solusi → Implikasi. Perhatikan berapa banyak usaha yang diperlukan
    untuk menyusun kembali konteks yang diperlukan setelah fakta!
 
