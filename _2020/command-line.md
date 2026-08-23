@@ -310,7 +310,7 @@ if [ -f ~/.aliases ]; then
 fi
 ```
 
-# Mesin Remote
+# Mesin Remote {: #remote-machines}
 
 Sudah semakin umum bagi programmer untuk menggunakan server remote dalam pekerjaan sehari-hari mereka. Jika Anda perlu menggunakan server remote untuk mendeploy perangkat lunak backend atau Anda membutuhkan server dengan kemampuan komputasi yang lebih tinggi, Anda akan menggunakan Secure Shell (SSH). Seperti kebanyakan alat yang dibahas, SSH sangat dapat dikonfigurasi sehingga layak untuk dipelajari.
 

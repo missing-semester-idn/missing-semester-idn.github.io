@@ -358,7 +358,7 @@ Firefox. Anda bahkan bisa mendapatkan binding Vim di [Jupyter
 notebooks](https://github.com/jupyterlab-contrib/jupyterlab-vim).
 Berikut adalah [daftar panjang](https://reversed.top/2016-08-13/big-list-of-vim-like-software) perangkat lunak dengan keybinding mirip vim.
 
-# Vim Lanjutan
+# Vim Lanjutan {: #advanced-vim}
 
 Berikut beberapa contoh untuk menunjukkan kekuatan editor ini. Kami tidak dapat mengajarkan
 semua hal seperti ini, tetapi Anda akan mempelajarinya seiring berjalannya waktu. Heuristik yang baik: setiap kali Anda menggunakan editor dan berpikir "pasti ada
@@ -378,7 +378,7 @@ Perintah `:s` (substitute) ([dokumentasi](https://vim.fandom.com/wiki/Search_and
 - `:sp` / `:vsp` untuk membagi window
 - Dapat memiliki beberapa tampilan dari buffer yang sama.
 
-## Macro
+## Macro {: #macros}
 
 - `q{character}` untuk mulai merekam macro di register `{character}`
 - `q` untuk berhenti merekam

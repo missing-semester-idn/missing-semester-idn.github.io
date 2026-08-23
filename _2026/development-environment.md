@@ -181,7 +181,7 @@ Cara terbaik untuk belajar Vim adalah mempelajari dasar-dasarnya (yang telah kit
 
 [Vim]: https://www.vim.org/
 
-# Code intelligence dan language server
+# Code intelligence dan language server {: #code-intelligence-and-language-servers}
 
 IDE umumnya menawarkan dukungan spesifik bahasa yang membutuhkan pemahaman semantik dari kode melalui ekstensi IDE yang terhubung ke _language server_ yang mengimplementasikan [Language Server Protocol](https://microsoft.github.io/language-server-protocol/). Sebagai contoh, [ekstensi Python untuk VS Code](https://marketplace.visualstudio.com/items?itemName=ms-python.python) bergantung pada [Pylance](https://marketplace.visualstudio.com/items?itemName=ms-python.vscode-pylance), dan [ekstensi Go untuk VS Code](https://marketplace.visualstudio.com/items?itemName=golang.go) bergantung pada [gopls](https://go.dev/gopls/) dari pihak pertama. Dengan menginstal ekstensi dan language server untuk bahasa yang Anda gunakan, Anda dapat mengaktifkan banyak fitur spesifik bahasa di IDE Anda, seperti:
 
@@ -198,7 +198,7 @@ Untuk beberapa bahasa, yang perlu Anda lakukan hanyalah menginstal ekstensi dan 
 
 Tergantung pada bahasanya, mungkin ada beberapa pengaturan yang dapat Anda konfigurasikan untuk language server Anda. Sebagai contoh, menggunakan dukungan Python di VS Code, Anda dapat menonaktifkan static type checking untuk proyek yang tidak menggunakan type annotation opsional Python.
 
-# Pengembangan berbasis AI
+# Pengembangan berbasis AI {: #ai-powered-development}
 
 Sejak diperkenalkannya [GitHub Copilot][github-copilot] menggunakan [model Codex](https://openai.com/index/openai-codex/) dari OpenAI pada pertengahan 2021, [LLM](https://en.wikipedia.org/wiki/Large_language_model) telah menjadi banyak digunakan dalam rekayasa perangkat lunak. Ada tiga bentuk utama yang digunakan saat ini: autocomplete, inline chat, dan coding agent.
 

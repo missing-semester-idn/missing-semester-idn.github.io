@@ -24,7 +24,7 @@ Sebagai topik bonus, kita juga akan membahas [regular expressions](#regular-expr
 
 Banyak dari alat-alat ini bersifat spesifik untuk bahasa pemrograman tertentu (misalnya, [Ruff](https://docs.astral.sh/ruff/) linter/formatter untuk Python). Dalam beberapa kasus, alat akan mendukung beberapa bahasa (misalnya, [Prettier](https://prettier.io/) code formatter). Namun, konsep-konsepnya hampir universal --- Anda dapat menemukan code formatter, linter, testing library, dan sebagainya untuk bahasa pemrograman apa pun.
 
-# Pemformatan
+# Pemformatan {: #formatting}
 
 Code auto-formatter secara otomatis mempercantik sintaks permukaan. Dengan cara ini, Anda dapat fokus pada masalah yang lebih dalam dan menantang, sementara alat auto-formatting menangani detail-detail sepele seperti konsistensi sintaks `'` versus `"` untuk string, memiliki spasi di sekitar operator biner (`x + y` alih-alih `x+y`), memiliki pernyataan `import` dalam urutan terurut, dan menghindari baris yang melebihi panjang tertentu. Salah satu manfaat utama code formatter adalah mereka menstandarisasi gaya kode di semua developer yang bekerja pada sebuah codebase.
 
@@ -32,7 +32,7 @@ Beberapa alat seperti Prettier [sangat dapat dikonfigurasi](https://prettier.io/
 
 Anda dapat mengatur [integrasi IDE](/2026/development-environment/#code-intelligence-and-language-servers) dengan code formatter Anda, sehingga kode Anda akan secara otomatis di-format saat Anda mengetik atau ketika Anda menyimpan file. Anda juga dapat menambahkan file [EditorConfig](https://editorconfig.org/) ke proyek Anda, yang mengkomunikasikan pengaturan tingkat proyek tertentu ke IDE Anda seperti ukuran indentasi untuk setiap jenis file.
 
-# Linting
+# Linting {: #linting}
 
 Linter menjalankan analisis statis (menganalisis kode Anda tanpa menjalankannya) untuk menemukan antipola dan masalah potensial dalam kode Anda. Alat-alat ini lebih mendalam daripada autoformatter, melihat melampaui sintaks permukaan. Kedalaman analisis bervariasi tergantung alat.
 
@@ -48,7 +48,7 @@ Selain linter spesifik bahasa, alat lain yang mungkin berguna adalah [semgrep](h
 semgrep -l python -e "subprocess.Popen(..., shell=True, ...)"
 ```
 
-# Pengujian
+# Pengujian {: #testing}
 
 Pengujian perangkat lunak adalah teknik standar untuk meningkatkan kepercayaan Anda pada kebenaran kode Anda. Anda menulis kode, dan kemudian Anda menulis kode yang menjalankan kode yang Anda tulis dan memunculkan error jika kode tidak bekerja sesuai yang diharapkan.
 
@@ -62,11 +62,11 @@ Code coverage adalah metrik yang dapat Anda gunakan untuk mengukur seberapa baik
 
 Seperti metrik lainnya, code coverage tidak sempurna; jangan terlalu berfokus pada coverage, fokuslah pada menulis tes berkualitas tinggi.
 
-# Hook pre-commit
+# Hook pre-commit {: #pre-commit-hooks}
 
 Git pre-commit [hooks](https://git-scm.com/book/en/v2/Customizing-Git-Git-Hooks), yang dipermudah oleh framework [pre-commit](https://pre-commit.com/), secara otomatis menjalankan kode yang ditentukan pengguna sebelum setiap Git commit. Proyek-proyek umumnya menggunakan pre-commit hooks untuk menjalankan formatter dan linter, dan terkadang tes, secara otomatis sebelum setiap commit, untuk memastikan bahwa kode yang di-commit sesuai dengan gaya kode proyek dan bebas dari masalah tertentu.
 
-# Integrasi berkelanjutan
+# Integrasi berkelanjutan {: #continuous-integration}
 
 Layanan continuous integration (CI) seperti [GitHub Actions](https://github.com/features/actions) dapat menjalankan skrip untuk Anda setiap kali Anda mendorong kode (atau pada setiap pull request, atau sesuai jadwal). Developer umumnya menggunakan layanan CI untuk menjalankan alat kualitas kode termasuk formatter, linter, dan tes. Untuk bahasa yang dikompilasi, Anda dapat memastikan kode dapat dikompilasi; untuk bahasa yang secara statis di-type, Anda dapat memastikan type checking berhasil. Menjalankan CI pada setiap push commit baru dapat menangkap error yang dimasukkan ke dalam versi utama kode; menjalankan pada pull request dapat menangkap masalah pada kontribusi dari kontributor; menjalankan sesuai jadwal dapat menangkap masalah dengan dependensi eksternal (misalnya, seorang developer secara tidak sengaja merilis breaking change sebagai [semver-compatible](/2026/shipping-code/#releases--versioning)).
 
@@ -76,9 +76,9 @@ Secara umum, skrip yang berjalan di CI tidak akan langsung membuat perubahan pad
 
 Repositori sering menyertakan [status badge](https://docs.github.com/en/actions/how-tos/monitor-workflows/add-a-status-badge) di README mereka, menampilkan status CI dan informasi lainnya seperti code coverage. Sebagai contoh, di bawah ini adalah status build Missing Semester saat ini.
 
-[![Build Status](https://github.com/missing-semester/missing-semester/actions/workflows/build.yml/badge.svg)](https://github.com/missing-semester/missing-semester/actions/workflows/build.yml) [![Links Status](https://github.com/missing-semester/missing-semester/actions/workflows/links.yml/badge.svg)](https://github.com/missing-semester/missing-semester/actions/workflows/links.yml)
+[![Build Status](https://github.com/missing-semester-idn/missing-semester-idn.github.io/actions/workflows/build.yml/badge.svg)](https://github.com/missing-semester-idn/missing-semester-idn.github.io/actions/workflows/build.yml) [![Links Status](https://github.com/missing-semester-idn/missing-semester-idn.github.io/actions/workflows/links.yml/badge.svg)](https://github.com/missing-semester-idn/missing-semester-idn.github.io/actions/workflows/links.yml)
 
-> [Links checker](https://github.com/missing-semester/missing-semester/blob/master/.github/workflows/links.yml) kami, yang menggunakan GitHub Action [proof-html](https://github.com/anishathalye/proof-html) sering gagal, biasanya karena masalah dengan situs web pihak ketiga. Namun, ini telah membantu kami menangkap dan memperbaiki banyak tautan yang rusak (terkadang karena kesalahan ketik, sebagian besar karena situs web memindahkan konten tanpa menambahkan redirect atau situs web yang menghilang).
+> [Links checker](https://github.com/missing-semester-idn/missing-semester-idn.github.io/blob/main/.github/workflows/links.yml) kami, yang menggunakan GitHub Action [proof-html](https://github.com/anishathalye/proof-html) sering gagal, biasanya karena masalah dengan situs web pihak ketiga. Namun, ini telah membantu kami menangkap dan memperbaiki banyak tautan yang rusak (terkadang karena kesalahan ketik, sebagian besar karena situs web memindahkan konten tanpa menambahkan redirect atau situs web yang menghilang).
 
 Cara yang baik untuk mempelajari detail layanan CI, formatter, linter, dan testing library adalah melalui contoh. Temukan proyek open-source berkualitas tinggi di GitHub --- semakin mirip dengan proyek Anda dalam bahasa pemrograman, domain, ukuran dan cakupan, dan sebagainya, semakin baik --- dan pelajari file `pyproject.toml`, `.github/workflows/`, `DEVELOPMENT.md`, dan file relevan lainnya.
 
@@ -86,13 +86,13 @@ Cara yang baik untuk mempelajari detail layanan CI, formatter, linter, dan testi
 
 Continuous deployment memanfaatkan infrastruktur CI untuk benar-benar melakukan _deploy_ perubahan. Misalnya, repositori Missing Semester menggunakan continuous deployment ke GitHub pages sehingga setiap kali kita melakukan `git push` catatan kuliah yang diperbarui, situs secara otomatis di-build dan di-deploy. Anda dapat membangun [artifacts](/2026/shipping-code/) lain di CI, seperti biner untuk aplikasi atau Docker image untuk layanan.
 
-# Command runner
+# Command runner {: #command-runners}
 
 Command runner seperti [just](https://github.com/casey/just) menyederhanakan tugas menjalankan perintah dalam konteks proyek. Saat Anda membangun infrastruktur kualitas kode untuk proyek Anda, Anda tidak ingin membuat developer Anda menghafal perintah seperti `uv run ruff check --fix`. Dengan command runner, ini bisa berubah menjadi `just lint`, dan Anda dapat memiliki pemanggilan analog seperti `just format`, `just typecheck`, dll., untuk semua alat berbeda yang mungkin ingin dijalankan oleh developer untuk proyek Anda.
 
 Beberapa manajer proyek atau paket spesifik bahasa memiliki dukungan bawaan untuk fungsionalitas semacam ini, yang berarti Anda tidak perlu menggunakan alat yang tidak spesifik bahasa seperti `just`. Misalnya, bagian `scripts` dari `package.json` untuk [npm](https://nodejs.org/en/learn/getting-started/an-introduction-to-the-npm-package-manager) (Node.js) dan bagian `tool.hatch.envs.*.scripts` dari `pyproject.toml` untuk [Hatch](https://hatch.pypa.io/) (Python) mendukung fungsionalitas ini.
 
-# Ekspresi reguler
+# Ekspresi reguler {: #regular-expressions}
 
 _Regular expressions_, yang umum disingkat sebagai "regex", adalah bahasa yang digunakan untuk merepresentasikan kumpulan string. Pola regex umumnya digunakan untuk pencocokan pola dalam berbagai konteks seperti alat command-line dan IDE. Misalnya, [ag](https://github.com/ggreer/the_silver_searcher) mendukung pola regex untuk pencarian di seluruh codebase (misalnya, `ag "import .* as .*"` akan menemukan semua import yang di-rename dalam Python), dan [go test](https://pkg.go.dev/cmd/go#hdr-Test_packages) mendukung opsi `-run [regexp]` untuk memilih subset tes. Lebih lanjut, bahasa pemrograman memiliki dukungan bawaan atau library pihak ketiga untuk pencocokan regular expression, sehingga Anda dapat menggunakan regex untuk fungsionalitas seperti pencocokan pola, validasi, dan parsing.
 

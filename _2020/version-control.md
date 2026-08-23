@@ -57,7 +57,7 @@ Ada banyak pendekatan ad-hoc yang bisa Anda ambil untuk version control. Git mem
 model yang dirancang dengan baik yang memungkinkan semua fitur bagus dari version control,
 seperti mempertahankan riwayat, mendukung cabang, dan memfasilitasi kolaborasi.
 
-## Snapshot
+## Snapshot {: #snapshots}
 
 Git memodelkan riwayat koleksi file dan folder dalam sebuah
 direktori tingkat atas sebagai serangkaian snapshot. Dalam terminologi Git, sebuah file disebut

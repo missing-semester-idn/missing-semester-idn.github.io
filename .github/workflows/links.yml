@@ -55,6 +55,9 @@ jobs:
             ^https:\/\/medium\.com\/
             ^https:\/\/www\.gnu\.org\/
             ^https:\/\/openai\.com\/
+            ^https:\/\/vim\.fandom\.com\/
+            ^https:\/\/news\.ycombinator\.com\/
+            ^https:\/\/i\.stack\.imgur\.com\/
           swap_urls: |
             {"^https:\\/\\/missing\\.csail\\.mit\\.edu/": "/",
              "^(https:\\/\\/github\\.com/.*)#.*$": "\\1"}

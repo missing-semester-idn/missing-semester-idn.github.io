@@ -57,7 +57,7 @@ Kejeniusan Git terletak pada model datanya yang dirancang dengan baik yang memun
 bagus dari version control, seperti mempertahankan riwayat history, mendukung branch, dan
 memungkinkan kolaborasi.
 
-## Snapshot
+## Snapshot {: #snapshots}
 
 Git memodelkan riwayat koleksi file dan folder dalam suatu
 direktori tingkat atas sebagai serangkaian snapshot. Dalam terminologi Git, sebuah file disebut

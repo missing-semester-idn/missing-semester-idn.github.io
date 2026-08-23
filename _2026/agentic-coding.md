@@ -44,7 +44,7 @@ Coding agents mendukung interaksi multi-turn, sehingga Anda dapat melakukan iter
 
 > Untuk demo yang lebih ilustratif, coba minta agent sebagai tindak lanjut untuk menjalankan script yang dihasilkan. Amati outputnya, dan coba minta untuk melakukan perubahan (misalnya, minta untuk hanya menyertakan URL absolut).
 
-# Cara kerja model dan agent AI
+# Cara kerja model dan agent AI {: #how-ai-models-and-agents-work}
 
 Menjelaskan secara lengkap cara kerja [large language models (LLMs)](https://en.wikipedia.org/wiki/Large_language_model) modern dan infrastruktur seperti agent harness berada di luar cakupan kursus ini. Namun, memiliki pemahaman tingkat tinggi tentang beberapa ide kunci sangat membantu untuk _menggunakan_ teknologi mutakhir ini secara efektif dan memahami keterbatasannya.
 
