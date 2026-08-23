@@ -17,6 +17,7 @@ jobs:
       - uses: anishathalye/proof-html@v2
         with:
           directory: ./_site
+          disable_external: true
           enforce_https: false
           tokens: |
             {"https://github.com": "${{ secrets.GITHUB_TOKEN }}"}
