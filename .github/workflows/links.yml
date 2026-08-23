@@ -59,6 +59,8 @@ jobs:
             ^https:\/\/news\.ycombinator\.com\/
             ^https:\/\/i\.stack\.imgur\.com\/
             ^https:\/\/vimways\.org\/
+            ^https:\/\/sipb\.mit\.edu
+            ^https:\/\/nixos\.org
           swap_urls: |
             {"^https:\\/\\/missing\\.csail\\.mit\\.edu/": "/",
              "^(https:\\/\\/github\\.com/.*)#.*$": "\\1"}
