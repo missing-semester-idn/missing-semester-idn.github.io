@@ -299,7 +299,7 @@ Secara default, `fasd` menambahkan perintah `z` yang dapat Anda gunakan untuk me
 
 Tool yang lebih kompleks tersedia untuk mendapatkan gambaran cepat tentang struktur direktori: [`tree`](https://linux.die.net/man/1/tree), [`broot`](https://github.com/Canop/broot), atau bahkan file manager lengkap seperti [`nnn`](https://github.com/jarun/nnn) atau [`ranger`](https://github.com/ranger/ranger).
 
-# Latihan {: #exercises}
+# Latihan
 
 1. Baca [`man ls`](https://www.man7.org/linux/man-pages/man1/ls.1.html) dan tulis perintah `ls` yang menampilkan file dengan cara berikut
 

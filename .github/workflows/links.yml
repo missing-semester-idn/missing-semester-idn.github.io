@@ -58,6 +58,7 @@ jobs:
             ^https:\/\/vim\.fandom\.com\/
             ^https:\/\/news\.ycombinator\.com\/
             ^https:\/\/i\.stack\.imgur\.com\/
+            ^https:\/\/vimways\.org\/
           swap_urls: |
             {"^https:\\/\\/missing\\.csail\\.mit\\.edu/": "/",
              "^(https:\\/\\/github\\.com/.*)#.*$": "\\1"}

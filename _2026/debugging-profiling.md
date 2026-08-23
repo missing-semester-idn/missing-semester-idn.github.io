@@ -239,7 +239,7 @@ Model bahasa besar telah menjadi asisten debugging yang secara mengejutkan bergu
 - Selalu verifikasi saran dengan alat debugging yang sebenarnya
 - Mereka bekerja paling baik sebagai pelengkap, bukan pengganti, untuk memahami kode Anda
 
-> Ini berbeda dari [kemampuan coding AI umum](/2026/development-environment/#ai-powered-development) yang dibahas dalam kuliah Development Environment. Di sini kita secara khusus berbicara tentang menggunakan LLM sebagai bantuan debugging.
+> Ini berbeda dari [kemampuan coding AI umum](/2026/development-environment/#pengembangan-berbasis-ai) yang dibahas dalam kuliah Development Environment. Di sini kita secara khusus berbicara tentang menggunakan LLM sebagai bantuan debugging.
 
 # Profiling
 

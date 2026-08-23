@@ -57,7 +57,7 @@ Kejeniusan Git terletak pada model datanya yang dirancang dengan baik yang memun
 bagus dari version control, seperti mempertahankan riwayat history, mendukung branch, dan
 memungkinkan kolaborasi.
 
-## Snapshot {: #snapshots}
+## Snapshot
 
 Git memodelkan riwayat koleksi file dan folder dalam suatu
 direktori tingkat atas sebagai serangkaian snapshot. Dalam terminologi Git, sebuah file disebut
@@ -173,7 +173,7 @@ Blob, tree, dan commit disatukan dengan cara ini: mereka semua adalah object. Ke
 mereka mereferensikan object lain, mereka sebenarnya tidak _berisi_ object tersebut dalam
 representasi on-disk mereka, tetapi memiliki referensi ke object tersebut melalui hash-nya.
 
-Sebagai contoh, tree untuk struktur direktori contoh [di atas](#snapshots)
+Sebagai contoh, tree untuk struktur direktori contoh [di atas](#snapshot)
 (divisualisasikan menggunakan `git cat-file -p 698281bc680d1995c5f4caaf3359721a5a58d48d`),
 terlihat seperti ini:
 

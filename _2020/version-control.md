@@ -57,7 +57,7 @@ Ada banyak pendekatan ad-hoc yang bisa Anda ambil untuk version control. Git mem
 model yang dirancang dengan baik yang memungkinkan semua fitur bagus dari version control,
 seperti mempertahankan riwayat, mendukung cabang, dan memfasilitasi kolaborasi.
 
-## Snapshot {: #snapshots}
+## Snapshot
 
 Git memodelkan riwayat koleksi file dan folder dalam sebuah
 direktori tingkat atas sebagai serangkaian snapshot. Dalam terminologi Git, sebuah file disebut
@@ -172,7 +172,7 @@ Blob, tree, dan commit disatukan dengan cara ini: semuanya adalah object. Ketika
 mereka merujuk ke object lain, mereka sebenarnya tidak _berisi_ object tersebut dalam
 representasi di disk mereka, tetapi memiliki referensi ke object tersebut berdasarkan hash-nya.
 
-Sebagai contoh, tree untuk struktur direktori contoh [di atas](#snapshots)
+Sebagai contoh, tree untuk struktur direktori contoh [di atas](#snapshot)
 (divisualisasikan menggunakan `git cat-file -p 698281bc680d1995c5f4caaf3359721a5a58d48d`),
 terlihat seperti ini:
 
